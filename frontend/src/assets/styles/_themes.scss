@@ -1,0 +1,25 @@
+// Light theme
+.light-theme {
+  --primary-bg: #ffffff;
+  --secondary-bg: #f5f5f5;
+  --text-color: #333333;
+  --border-color: #e0e0e0;
+  
+  // Component specific
+  --card-bg: #ffffff;
+  --input-bg: #ffffff;
+  --sidebar-bg: #f5f5f5;
+}
+
+// Dark theme
+.dark-theme {
+  --primary-bg: #303030;
+  --secondary-bg: #424242;
+  --text-color: #ffffff;
+  --border-color: #616161;
+  
+  // Component specific
+  --card-bg: #424242;
+  --input-bg: #303030;
+  --sidebar-bg: #212121;
+}
